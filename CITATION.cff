@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite them as below."
+title: "Social Facilitation and Impairment in Saccade and Antisaccade Sequences: A Dual Eye-tracking Study of Co-action and Monitoring"
+type: dataset
+version: 1.0.0
+authors:
+  - family-names: Wilkosz
+    given-names: Anna Maria
+    affiliation: "Centre for Cognitive Science, Jagiellonian University"
+    orcid: "https://orcid.org/0009-0008-8391-2377"
+  - family-names: Çağlayan
+    given-names: Melike
+    affiliation: "Centre for Cognitive Science, Jagiellonian University"
+    orcid: "https://orcid.org/0000-0002-2388-1256"
+  - family-names: Acartürk
+    given-names: Cengiz
+    affiliation: "Centre for Cognitive Science, Jagiellonian University"
+    orcid: "https://orcid.org/0000-0002-5443-6868"
+repository-code: "https://github.com/acarturk/Co-Gaze"
+license: CC-BY-4.0
+keywords:
+  - social facilitation
+  - social presence
+  - antisaccade
+  - saccade latency
+  - dual eye tracking
